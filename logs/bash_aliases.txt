@@ -1,0 +1,19 @@
+$ shopt -s expand_aliases
+$ source ./.bashrc
+$ alias ll .. gs gl
+alias ll='ls -alhF'
+alias ..='cd ..'
+alias gs='git status --short --branch'
+alias gl='git log --oneline --decorate -n 5'
+$ ll simulator.py
+-rw-rw-r-- 1 yzq yzq 3.5K Dec 13 22:29 simulator.py
+$ cd screenshots
+$ ..
+$ basename "$PWD"
+人形机器人作业1.2
+$ gs -uno
+## main
+$ gl
+7d3cce7 (HEAD -> main) Implement shell aliases and robot obstacle detection
+PASS: all four aliases loaded and executed.
+Exit status: 0

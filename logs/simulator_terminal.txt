@@ -1,0 +1,14 @@
+$ python3 simulator.py --seed 42 --obstacle-pos 10
+robot_1
+[robot_1] System booting
+Obstacle configured at 10.00 m
+Status: Moving | Pos: 1.53 m | Battery: 155.0%
+Status: Moving | Pos: 2.93 m | Battery: 150.0%
+Status: Moving | Pos: 4.39 m | Battery: 145.0%
+Status: Moving | Pos: 5.83 m | Battery: 140.0%
+Status: Moving | Pos: 7.38 m | Battery: 135.0%
+Status: Moving | Pos: 8.92 m | Battery: 130.0%
+WARNING: Obstacle at 10.00 m | Pos: 8.92 m | Next: 10.49 m
+Obstacle detected. Robot stopped.
+System shutdown
+Exit status: 0

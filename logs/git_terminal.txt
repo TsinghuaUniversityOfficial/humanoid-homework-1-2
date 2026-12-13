@@ -1,0 +1,19 @@
+$ git log -1 --oneline
+7d3cce7 (HEAD -> main) Implement shell aliases and robot obstacle detection
+$ git status --short --branch -uno
+## main
+$ git show --format=short --stat=76 HEAD
+commit 7d3cce7d574c6dc59310b1a42119c9f04a7e9cf4 (HEAD -> main)
+Author: yzq <yzq@localhost>
+
+    Implement shell aliases and robot obstacle detection
+
+ .bashrc         |  14 +++++
+ .gitignore      |   2 +
+ README.md       |  38 ++++++++++++
+ qt_simulator.py | 173 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+ simulator.py    | 105 +++++++++++++++++++++++++++++++
+ 5 files changed, 332 insertions(+)
+$ git remote -v
+No remote configured.
+Exit status: 0
